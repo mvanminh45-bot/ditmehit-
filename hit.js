@@ -2483,7 +2483,7 @@ function savePredictionToHistory(type, phien, prediction, confidence) {
     phien: phien.toString(),
     du_doan: normalizeResult(prediction),
     ti_le: `${confidence}%`,
-    id: '@mryanhdz',
+    id: '@vanminh2603',
     timestamp: new Date().toISOString()
   };
   
@@ -2525,7 +2525,7 @@ app.get('/hu', async (req, res) => {
       phien_hien_tai: nextPhien.toString(),
       du_doan: normalizeResult(result.prediction),
       ti_le: `${result.confidence}%`,
-      id: '@tiendataox'
+      id: '@vanminh2603'
     });
   } catch (error) {
     console.error('Error:', error);
@@ -2562,7 +2562,7 @@ app.get('/md5', async (req, res) => {
       phien_hien_tai: nextPhien.toString(),
       du_doan: normalizeResult(result.prediction),
       ti_le: `${result.confidence}%`,
-      id: '@tiendataox'
+      id: '@vanminh2603'
     });
   } catch (error) {
     console.error('Error:', error);
